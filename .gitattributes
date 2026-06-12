@@ -1,0 +1,11 @@
+# このプロジェクトはファイルごとにエンコード/改行が要件。gitの自動変換で壊さない。
+# テキスト系は改行をLFに固定（現状LF・内容はそのまま）。
+*.py   text eol=lf
+*.md   text eol=lf
+*.bat  text eol=lf
+*.json text eol=lf
+.gitignore     text eol=lf
+.gitattributes text eol=lf
+
+# start_keycounter.vbs は CP932(Shift-JIS)。改行・エンコードを一切変換しない。
+*.vbs  -text

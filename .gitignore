@@ -1,0 +1,11 @@
+# 自動生成される個人の稼働データ・設定（公開しない）
+keycount_data.json
+claude_time_data.json
+keycounter_config.json
+
+# 原子的書き込みの一時ファイル
+*.tmp
+
+# Python キャッシュ
+__pycache__/
+*.pyc
